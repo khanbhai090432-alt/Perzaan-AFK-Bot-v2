@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "AFK BOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "donesmpmc.aternos.me",
-    "port": 43517,
+    "ip": "playredmc.aternos.me",
+    "port": 50258,
     "version": "1.21.1"
   },
   "position": {
